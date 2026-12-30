@@ -1,4 +1,3 @@
 DFire
 JoJoCorgi
-~Entity_pop~
 ~WiggleMama~
